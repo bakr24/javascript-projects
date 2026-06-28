@@ -8,7 +8,7 @@ This repository contains three beginner JavaScript projects built using HTML, CS
 
 A simple counter application with Increase, Decrease, and Reset buttons.
 
-![Counter App](counter.png)
+![Counter App](counter/counter.png)
 
 ---
 
@@ -16,7 +16,7 @@ A simple counter application with Increase, Decrease, and Reset buttons.
 
 A multiple-choice quiz application that displays questions, checks answers, and shows the final score.
 
-![Quiz App](quiz.png)
+![Quiz App](quiz-app/quiz.png)
 
 ---
 
@@ -24,7 +24,7 @@ A multiple-choice quiz application that displays questions, checks answers, and 
 
 A simple to-do list where users can add and delete tasks.
 
-![To-Do List App](todo.png)
+![To-Do List App](todo-list/todo.png)
 
 ---
 
